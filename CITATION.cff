@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use these data, please cite the preprints below."
+title: "Generative AI in job interviews: open research data"
+type: dataset
+authors:
+  - family-names: Ha
+    given-names: Mike
+    affiliation: "CoPilot Interview, NeuraSense AI LLC"
+license: CC-BY-4.0
+url: "https://copilotinterview.com/research"
+repository-code: "https://github.com/MikeHaghighi/ai-job-interview-research"
+keywords:
+  - generative AI
+  - job interviews
+  - hiring policy
+  - AI interviewers
+  - search queries
+  - personnel selection
+preferred-citation:
+  type: generic
+  title: "What Employers Tell Job Candidates About Using Generative AI: A Document Analysis of 79 Published Hiring Policies"
+  authors:
+    - family-names: Ha
+      given-names: Mike
+  year: 2026
+  publisher:
+    name: Zenodo
+  doi: "10.5281/zenodo.24707029"
+  notes: "Preprint, version 1"
+references:
+  - type: generic
+    title: "What People Ask Search Engines About AI in Job Interviews: A Query Analysis (September–December 2026)"
+    authors:
+      - family-names: Ha
+        given-names: Mike
+    year: 2026
+    publisher:
+      name: Zenodo
+    doi: "10.5281/zenodo.24874685"
+    notes: "Preprint, version 1"

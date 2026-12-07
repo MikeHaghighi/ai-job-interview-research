@@ -1,0 +1,463 @@
+{
+ "frame": {
+  "identified": 2894,
+  "excluded": {
+   "EXCL_LONG": 104,
+   "EXCL_AGENT": 2,
+   "EXCL_PERSONAL": 1
+  },
+  "excluded_impr_share_of_all": {
+   "EXCL_LONG": 2.6,
+   "EXCL_AGENT": 0.0,
+   "EXCL_PERSONAL": 0.0
+  },
+  "analysed": 2787,
+  "nav_n": 9,
+  "nav_share_of_analysed": 5.0,
+  "oos_n": 165,
+  "oos_share_of_analysed": 1.4,
+  "themed_n": 2613,
+  "themed_share_of_analysed": 93.6
+ },
+ "concentration": {
+  "top25": 48.6,
+  "top100": 66.5,
+  "top300": 80.5,
+  "single_impression_queries": 676,
+  "queries_10plus": 899,
+  "median_words": 4,
+  "share_8plus_words_n": 16.1
+ },
+ "themes": [
+  {
+   "theme": "T1",
+   "name": "Employer use of AI interviewers",
+   "n": 360,
+   "n_share": 13.8,
+   "impr_share": 11.4,
+   "impr_share_identifiable": 15.5,
+   "median_words": 4.0,
+   "question_form_n_share": 40.6,
+   "top": [
+    "what companies use ai interviews",
+    "starbucks ai interview",
+    "what companies do ai interviews",
+    "which companies use ai interviews",
+    "companies that use ai interviews",
+    "companies using ai for interviews"
+   ]
+  },
+  {
+   "theme": "T2",
+   "name": "Passing or preparing for an AI-led interview",
+   "n": 100,
+   "n_share": 3.8,
+   "impr_share": 1.1,
+   "impr_share_identifiable": 1.5,
+   "median_words": 5.0,
+   "question_form_n_share": 43.0,
+   "top": [
+    "how to fail an ai job interview",
+    "how to fail an ai interview",
+    "alorica ai interview questions",
+    "buzzwords to say in ai interview",
+    "how to fail ai job interview",
+    "how to fail ai interview"
+   ]
+  },
+  {
+   "theme": "T3",
+   "name": "Candidate-side live AI help",
+   "n": 684,
+   "n_share": 26.2,
+   "impr_share": 49.0,
+   "impr_share_identifiable": 66.7,
+   "median_words": 4.0,
+   "question_form_n_share": 7.2,
+   "top": [
+    "interview copilot",
+    "ai interview assistant",
+    "ai interview copilot",
+    "interview copilot ai",
+    "ai interview helper",
+    "interview ai assistant"
+   ]
+  },
+  {
+   "theme": "T4",
+   "name": "Practice and preparation with AI",
+   "n": 403,
+   "n_share": 15.4,
+   "impr_share": 4.3,
+   "impr_share_identifiable": 5.8,
+   "median_words": 4,
+   "question_form_n_share": 20.3,
+   "top": [
+    "which premium ai tutor apps offer english job interview practice?",
+    "ai interview simulator",
+    "ai interview coach",
+    "ai mock interview free",
+    "free ai interview practice",
+    "ai mock interview for english learners"
+   ]
+  },
+  {
+   "theme": "T5",
+   "name": "Rules, ethics, legality and detection",
+   "n": 91,
+   "n_share": 3.5,
+   "impr_share": 0.7,
+   "impr_share_identifiable": 1.0,
+   "median_words": 5,
+   "question_form_n_share": 30.8,
+   "top": [
+    "do ai interview assistants show in meeting participant lists",
+    "ai assisted coding interview for clubs in colleg",
+    "ai interview responsibl",
+    "atlassian ai coding interview",
+    "candidate consent ai interview",
+    "meta ai coding interview"
+   ]
+  },
+  {
+   "theme": "T6",
+   "name": "Organization or hiring-side tools",
+   "n": 454,
+   "n_share": 17.4,
+   "impr_share": 6.9,
+   "impr_share_identifiable": 9.4,
+   "median_words": 7.5,
+   "question_form_n_share": 39.4,
+   "top": [
+    "hinterview.ai reporting feature product",
+    "which ai interviewer asks the best follow-up questions",
+    "can recruiters use ai to take interview notes?",
+    "interview copilot for hiring managers",
+    "ai interview summaries",
+    "which ai video interview tool works for interviews with doctors and nurses?"
+   ]
+  },
+  {
+   "theme": "T7",
+   "name": "Generic or unclear intent",
+   "n": 521,
+   "n_share": 19.9,
+   "impr_share": 26.6,
+   "impr_share_identifiable": null,
+   "median_words": 3,
+   "question_form_n_share": 6.1,
+   "top": [
+    "ai interview",
+    "ai interview online free",
+    "ai interviewer",
+    "free ai interview",
+    "ai interview software",
+    "ai interview free"
+   ]
+  }
+ ],
+ "flags": {
+  "flag_free": {
+   "n": 217,
+   "impr_share": 11.9
+  },
+  "flag_realtime": {
+   "n": 139,
+   "impr_share": 3.8
+  },
+  "flag_platform": {
+   "n": 72,
+   "impr_share": 1.3
+  },
+  "flag_technical": {
+   "n": 101,
+   "impr_share": 1.3
+  },
+  "flag_conceal": {
+   "n": 21,
+   "impr_share": 0.2
+  },
+  "flag_general_llm": {
+   "n": 115,
+   "impr_share": 1.5
+  },
+  "conceal_within_T3_impr_share": 0.4,
+  "free_within_T3_impr_share": 12.5,
+  "realtime_within_T3_impr_share": 7.2,
+  "technical_within_T3_impr_share": 1.5,
+  "general_llm_within_T4_n": 72,
+  "general_llm_within_T4_impr_share": 23.8
+ },
+ "subintents": [
+  {
+   "theme": "T1",
+   "label": "which companies use AI interviews",
+   "regex": "compan|employers|who uses|which (firms|brands)",
+   "n": 56,
+   "share_of_theme_impr": 49.9
+  },
+  {
+   "theme": "T1",
+   "label": "what it is / how it works / how it scores",
+   "regex": "how (does|do)|what is|what are|score|scoring|work|means|meaning|explain",
+   "n": 52,
+   "share_of_theme_impr": 6.0
+  },
+  {
+   "theme": "T1",
+   "label": "deleting, removing or skipping one",
+   "regex": "delete|cancel|reschedul|skip|refuse|opt out|retake|get rid|remove",
+   "n": 9,
+   "share_of_theme_impr": 2.9
+  },
+  {
+   "theme": "T2",
+   "label": "failing, trolling or gaming the AI interviewer",
+   "regex": "fail|troll|ragebait|messing|fired|break|beat|buzzword",
+   "n": 14,
+   "share_of_theme_impr": 47.0
+  },
+  {
+   "theme": "T2",
+   "label": "questions asked in a named AI interview",
+   "regex": "question",
+   "n": 26,
+   "share_of_theme_impr": 23.8
+  },
+  {
+   "theme": "T2",
+   "label": "passing, tips, preparing",
+   "regex": "pass|tip|prepar|crack|expect|look for|practice|prep",
+   "n": 36,
+   "share_of_theme_impr": 17.5
+  },
+  {
+   "theme": "T3",
+   "label": "comparisons, alternatives, reviews",
+   "regex": "alternative|\\bvs\\b|versus|review|reddit|compare|comparison|best",
+   "n": 92,
+   "share_of_theme_impr": 4.9
+  },
+  {
+   "theme": "T4",
+   "label": "mock interviews, simulators, coaches",
+   "regex": "mock|simulat|practice|practise|coach|trainer|role.?play",
+   "n": 187,
+   "share_of_theme_impr": 54.2
+  },
+  {
+   "theme": "T4",
+   "label": "English-language practice",
+   "regex": "english|esl|learner|ielts|accent|pronunciation",
+   "n": 14,
+   "share_of_theme_impr": 10.3
+  },
+  {
+   "theme": "T5",
+   "label": "AI-enabled or AI-assisted coding interview formats",
+   "regex": "coding|code|hackerrank|coderpad|ai.?(enabled|assisted|native)",
+   "n": 44,
+   "share_of_theme_impr": 45.9
+  },
+  {
+   "theme": "T5",
+   "label": "detection, proctoring, visibility",
+   "regex": "detect|tell if|proctor|participant|show in|cheat|caught",
+   "n": 14,
+   "share_of_theme_impr": 19.3
+  },
+  {
+   "theme": "T5",
+   "label": "legality, fairness, consent, privacy, policy",
+   "regex": "legal|illegal|law|act\\b|fair|bias|consent|privacy|data|ban|compliance|dpa|responsib|policy|safe|refuse",
+   "n": 29,
+   "share_of_theme_impr": 31.7
+  },
+  {
+   "theme": "T6",
+   "label": "notes, transcription, summaries, scheduling",
+   "regex": "note|transcri|summar|schedul|record",
+   "n": 63,
+   "share_of_theme_impr": 15.3
+  },
+  {
+   "theme": "T6",
+   "label": "ATS integration, pricing, vendor comparison",
+   "regex": "\\bats\\b|pric|cost|compar|\\bvs\\b|alternativ|review|vendor|evaluat",
+   "n": 112,
+   "share_of_theme_impr": 18.9
+  }
+ ],
+ "named": {
+  "employers": 47,
+  "vendors": 20
+ },
+ "language": {
+  "n": {
+   "English": 2720,
+   "Spanish": 22,
+   "French": 13,
+   "Japanese": 9,
+   "Korean": 7,
+   "Portuguese": 4,
+   "German": 4,
+   "Chinese": 3,
+   "Arabic": 2,
+   "Indonesian": 2,
+   "Russian/Ukrainian": 1
+  },
+  "non_english_n": 67,
+  "non_english_impr_share": 0.3,
+  "non_english_by_theme": {
+   "T4": 21,
+   "T7": 25,
+   "T6": 6,
+   "T2": 5,
+   "T3": 6,
+   "T1": 3,
+   "OOS": 1
+  }
+ },
+ "countries": {
+  "n_countries": 186,
+  "top": [
+   [
+    "USA",
+    55.6
+   ],
+   [
+    "IND",
+    10.4
+   ],
+   [
+    "GBR",
+    4.0
+   ],
+   [
+    "CAN",
+    3.3
+   ],
+   [
+    "AUS",
+    1.4
+   ],
+   [
+    "PHL",
+    1.4
+   ],
+   [
+    "DEU",
+    1.3
+   ],
+   [
+    "FRA",
+    0.9
+   ],
+   [
+    "ITA",
+    0.9
+   ],
+   [
+    "PAK",
+    0.9
+   ]
+  ],
+  "outside_us": 44.4
+ },
+ "months": {
+  "M1": {
+   "theme_share": {
+    "T1": 0.2,
+    "T2": 0.0,
+    "T3": 93.7,
+    "T4": 0.3,
+    "T5": 0.0,
+    "T6": 3.3,
+    "T7": 2.6
+   },
+   "unmatched": 0
+  },
+  "M2": {
+   "theme_share": {
+    "T1": 3.9,
+    "T2": 0.0,
+    "T3": 72.1,
+    "T4": 1.1,
+    "T5": 0.3,
+    "T6": 7.0,
+    "T7": 15.6
+   },
+   "unmatched": 0
+  },
+  "M3": {
+   "theme_share": {
+    "T1": 14.6,
+    "T2": 1.0,
+    "T3": 40.9,
+    "T4": 2.2,
+    "T5": 0.2,
+    "T6": 4.5,
+    "T7": 36.5
+   },
+   "unmatched": 0
+  },
+  "index": {
+   "M1": 100,
+   "M2": 211,
+   "M3": 665
+  },
+  "top300_coverage": {
+   "M1": 88,
+   "M2": 84,
+   "M3": 78
+  }
+ },
+ "sensitivity": {
+  "main": {
+   "T1": 11.4,
+   "T2": 1.1,
+   "T3": 49.0,
+   "T4": 4.3,
+   "T5": 0.7,
+   "T6": 6.9,
+   "T7": 26.6
+  },
+  "no_copilot": {
+   "T1": 16.3,
+   "T2": 1.6,
+   "T3": 29.9,
+   "T4": 6.0,
+   "T5": 1.0,
+   "T6": 7.4,
+   "T7": 37.8
+  },
+  "no_copilot_n_removed": 233,
+  "free_generic_to_T4": {
+   "T1": 11.4,
+   "T2": 1.1,
+   "T3": 49.0,
+   "T4": 9.5,
+   "T5": 0.7,
+   "T6": 6.9,
+   "T7": 21.4
+  },
+  "without_top5": {
+   "T1": 17.1,
+   "T2": 1.7,
+   "T3": 41.1,
+   "T4": 6.4,
+   "T5": 1.1,
+   "T6": 10.5,
+   "T7": 22.0
+  },
+  "unweighted_distinct": {
+   "T1": 13.8,
+   "T2": 3.8,
+   "T3": 26.2,
+   "T4": 15.4,
+   "T5": 3.5,
+   "T6": 17.4,
+   "T7": 19.9
+  }
+ }
+}
